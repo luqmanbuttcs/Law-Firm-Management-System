@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LawFirm.Core/LawFirm.Core.csproj" />
+  <Project Path="LawFirm.Tests/LawFirm.Tests.csproj" />
+  <Project Path="LawFirm.UI/LawFirm.UI.csproj" />
+</Solution>
