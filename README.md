@@ -1,6 +1,6 @@
 # Law Firm Management System
 
-A comprehensive, 3-tier C# Windows Forms desktop application designed to streamline operations for a modern law firm. The system handles Client Management, Lawyer Assignments, Case Tracking, Hearing Schedules, Document Uploads, and Invoicing, featuring role-based access control and detailed management reports.
+A comprehensive, 3-tier C# Windows Forms desktop application designed to streamline operations for a modern law firm. The system handles Client Management, Lawyer Assignments, Case Tracking, Hearing Schedules, Document Uploadds, and Invoicing, featuring role-based access control and detailed management reports.
 
 ---
 
@@ -59,7 +59,7 @@ LawFirmManagementSystem/
 │       ├── AdminUI/                # Admin Dashboards
 │       ├── CaseUI/                 # Case Management Forms
 │       ├── ClientUI/               # Client Dashboards & Management
-│       ├── DocumentUI/             # Document Uploads & Viewers
+│       ├── DocumentUI/             # Document Uploadds & Viewers
 │       ├── HearingUI/              # Hearing Schedulers
 │       ├── InvoiceUI/              # Billing & Invoicing Forms
 │       ├── LawyerUI/               # Lawyer Management
